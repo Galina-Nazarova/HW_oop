@@ -54,4 +54,3 @@ print(category2.products)
 
 print(Category.category_count)
 print(Category.product_count)
-
